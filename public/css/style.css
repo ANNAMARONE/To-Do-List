@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    background-color: #64B5F6;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+.container {
+    width: 100%;
+    padding: 30px 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "add add"
+        "unc cmp";
+    gap: 25px;
+}
+
+.input-field {
+    width: 100%;
+    max-width: 500px;
+    background-color: #90CAF9;
+    border-radius: 12px;
+    grid-area: add;
+    padding: 20px;
+    justify-self: center;
+}
+
+.input-field input[type="text"],
+.input-field textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    background-color: #E3F2FD;
+    font-size: 14px;
+}
+
+.input-field textarea {
+    resize: none;
+    height: 70px;
+}
+
+.input-field .add {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #1565C0;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.3s ease;
+}
+
+.input-field .add:hover {
+    background-color: #0D47A1;
+}
+
+.uncomp-tasks,
+.comp-tasks {
+    min-height: 150px;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.uncomp-tasks {
+    grid-area: unc;
+}
+
+.comp-tasks {
+    grid-area: cmp;
+}
+
+.item {
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+}
+
+.item,
+h3 {
+    font-size: 16px;
+
+}
+
+.item:hover {
+    background-color: #e3f2fd;
+}
+
+.item span {
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.actions form {
+    margin: 0;
+}
+
+.actions button,
+.actions a {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    color: #333;
+    transition: color 0.2s ease;
+}
+
+.check i.completed {
+    color: #2E7D32;
+    /* vert */
+}
+
+.check:hover {
+    color: #2E7D32;
+}
+
+.edit:hover {
+    color: #1565C0;
+}
+
+.trash:hover {
+    color: #C62828;
+}
+
+@media only screen and (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "add"
+            "unc"
+            "cmp";
+        padding: 20px;
+    }
+}
