@@ -2,20 +2,10 @@
 
 @section('content')
 
-    <div class="input-field">
-        <form action="{{ route('tasks.store') }}" method="POST">
-            @csrf
-            <input type="text" name="titre" placeholder="Ajouter un titre" required>
-            <textarea name="description" placeholder="Ajouter une description (optionnel)">
+    @include('tasks.create')
 
-                    </textarea>
-            <button type="submit" class="add">
-                <i class="fa fa-plus"></i> Ajouter
-            </button>
-        </form>
-    </div>
-
-    <div class="uncomp-tasks">
+    {{-- afficher les tâches en cours --}}
+    <div class="taches-en_cours">
         <h2>Tâches en cours</h2>
         <ul class="items">
             @foreach($tasks->where('statut', 'en_cours') as $task)
@@ -48,8 +38,8 @@
         </ul>
     </div>
 
-    {{-- Tâches terminées --}}
-    <div class="comp-tasks">
+    {{-- Afficher les tâches terminées --}}
+    <div class="taches-termine">
         <h2>Tâches terminées</h2>
         <ul class="items">
             @foreach($tasks->where('statut', 'terminé') as $task)

@@ -94,8 +94,8 @@ ul {
     background-color: #0D47A1;
 }
 
-.uncomp-tasks,
-.comp-tasks {
+.taches-en_cours,
+.taches-termine {
     min-height: 150px;
     padding: 20px;
     border-radius: 15px;
@@ -103,11 +103,11 @@ ul {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
 
-.uncomp-tasks {
+.taches-en_cours {
     grid-area: unc;
 }
 
-.comp-tasks {
+.taches-termine {
     grid-area: cmp;
 }
 
@@ -157,7 +157,6 @@ h3 {
 
 .check i.completed {
     color: #2E7D32;
-    /* vert */
 }
 
 .check:hover {

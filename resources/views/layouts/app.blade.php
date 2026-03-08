@@ -13,7 +13,7 @@
 
 <body>
     <header class="header">
-        <h1>TODO List</h1>
+        <h1>Gestion de Tâches</h1>
     </header>
     <div class="container">
         @yield('content')

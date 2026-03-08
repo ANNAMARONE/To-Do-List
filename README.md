@@ -7,53 +7,97 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
-## About Laravel
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+# Todo List - Laravel
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Description
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Cette application est une **Todo List** développée avec  **Laravel** .
+Elle permet aux utilisateurs de gérer leurs tâches facilement : ajouter, modifier, supprimer et marquer une tâche comme terminée.
 
-## Learning Laravel
+## Fonctionnalités
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+* Ajouter une nouvelle tâche
+* Modifier une tâche
+* Supprimer une tâche
+* Marquer une tâche comme **terminée**
+* Remettre une tâche **en cours**
+* Affichage des tâches **en cours** et **terminées**
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Technologies utilisées
 
-## Laravel Sponsors
+* PHP
+* Laravel
+* Blade (Template Engine)
+* HTML / CSS
+* Font Awesome (icônes)
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Installation
 
-### Premium Partners
+1. Cloner le projet
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+```
+git clone https://github.com/ANNAMARONE/To-Do-List.git
+```
 
-## Contributing
+2. Aller dans le dossier du projet
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```
+cd To-Do-List
+```
 
-## Code of Conduct
+3. Installer les dépendances
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```
+composer install
+```
 
-## Security Vulnerabilities
+4. Copier le fichier `<span>.env</span>`
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```
+cp .env.example .env
+```
 
-## License
+5. Générer la clé de l'application
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```
+php artisan key:generate
+```
+
+6. Configurer la base de données dans `<span>.env</span>`
+7. Lancer les migrations
+
+```
+php artisan migrate
+```
+
+8. Démarrer le serveur
+
+```
+php artisan serve
+```
+
+L'application sera accessible sur :
+
+```
+http://127.0.0.1:8000
+```
+
+## Structure principale
+
+```
+app/
+
+ └── Http/Controllers/
+     └── TaskController.php
+
+resources/views/tasks/
+ ├── index.blade.php
+ ├── create.blade.php
+ └── edit.blade.php
+
+database/migrations/
+ └── create_tasks_table.php
+```
+
+![Aperçu](image/README/gestion-taches.png)

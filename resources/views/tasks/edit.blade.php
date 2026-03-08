@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-
+    {{-- formulaire pour modifier une tâche --}}
     <div class="input-field">
         <form action="{{ route('tasks.update', $task) }}" method="POST">
             @csrf
